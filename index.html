@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CS2 - Calculator</title>
+    <link rel="icon" type="image/svg+xml" href="./public/assets/icons/csgo-4.svg">
+    <link rel="stylesheet" href="./src/css/styles.css">
+    <script type="module" src="./dist/main.js" defer></script>
+</head>
+<body>
+
+<div class="background"></div>
+<div class="overlay"></div>
+<div class="scan-lines"></div>
+
+<div class="particles"></div>
+
+<div class="app-container">
+    <main class="app">
+        <header class="app__topbar">
+            <div>
+                <p class="app__tiny-label">TACTICAL DEVICE</p>
+                <h1 class="app__title">CS2 CALCULATOR</h1>
+            </div>
+
+            <div class="status">
+                <span class="status__dot"></span>
+                <span class="status__text" id="statusText">SAFE</span>
+            </div>
+        </header>
+
+        <div class="app__display">0</div>
+
+        <div class="app__keypad keypad">
+            <button class="key number" data-value="7">7</button>
+            <button class="key number" data-value="8">8</button>
+            <button class="key number" data-value="9">9</button>
+            <button class="key operation" data-op="divide">÷</button>
+
+            <button class="key number" data-value="4">4</button>
+            <button class="key number" data-value="5">5</button>
+            <button class="key number" data-value="6">6</button>
+            <button class="key operation" data-op="multiply">×</button>
+
+            <button class="key number" data-value="1">1</button>
+            <button class="key number" data-value="2">2</button>
+            <button class="key number" data-value="3">3</button>
+            <button class="key operation" data-op="subtract">-</button>
+
+            <button class="key number" data-value="0">0</button>
+            <button class="key number" data-value=".">.</button>
+            <button class="key operation" data-op="add">+</button>
+
+            <button class="key special" id="clear" data-op="clear">C</button>
+            <button class="key special" id="delete" data-op="delete">DEL</button>
+            <button class="key special" id="power" data-op="power">xʸ</button>
+            <button class="key special" id="sqrt" data-op="sqrt">√</button>
+
+            <button class="key key--equals" id="equals">EXECUTE</button>
+        </div>
+
+        <div class="app__warning">
+            SYSTEM NOMINAL
+        </div>
+
+        <section class="bomb bomb--hidden">
+            <h2 class="bomb__title">BOMB HAS BEEN PLANTED</h2>
+            <div class="bomb__timer">00:40</div>
+            <div class="bomb__defuse defuse">
+                <input class="defuse__input" type="password" maxlength="7" placeholder="7355608">
+                <button type="button" class="defuse__button">DEFUSE</button>
+            </div>
+        </section>
+    </main>
+
+    <audio id="bombAudio" src="./public/assets/audios/beep.mp3"></audio>
+    <audio id="explosionAudio" src="./public/assets/audios/explosion.mp3"></audio>
+    <audio id="successAudio" src="./public/assets/audios/success.mp3"></audio>
+    <audio id="clickAudio" src="./public/assets/audios/click.mp3"></audio>
+
+</div>
+</body>
+</html>
